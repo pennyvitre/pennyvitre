@@ -1,0 +1,37 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Second SLH-DSA implementation for the cross-check
+        run: npm install --prefix /tmp/noble @noble/post-quantum@0.5.4
+      - name: Tests (the suite blocks the network itself)
+        env:
+          PYTHONPATH: src
+          NOBLE_SLH_DSA: /tmp/noble/node_modules/@noble/post-quantum/slh-dsa.js
+        run: python -m unittest discover -s tests -v
+  contract:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: chain
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npx hardhat test

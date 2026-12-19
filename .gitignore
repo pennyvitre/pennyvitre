@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+dist/
+build/
+*.egg-info/
+.venv/
+chain/.env
+chain/node_modules/
+chain/cache/
+chain/artifacts/

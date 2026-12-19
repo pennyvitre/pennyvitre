@@ -1,0 +1,14 @@
+{
+  "name": "pennyvitre-chain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pennyvitre: a free, ownerless anchor for vault seals on Robinhood Chain. Only hashes go on chain. Unaudited.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "hardhat": "^2.29.2"
+  }
+}

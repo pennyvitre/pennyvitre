@@ -1,0 +1,15 @@
+{
+  "chainId": 4663,
+  "contracts": {
+    "seals": {
+      "name": "PennyvitreSeals",
+      "tx": "0xfe7c98efa3d1e9c60f1c52b6a5fa185b9f788933dbbcc5dab3c7a7393ee13b3c",
+      "args": [],
+      "address": "0x307bCa7e813E488cFB058B770D2b6326ED6A70F6",
+      "block": 141620986,
+      "verified": "exact_match"
+    }
+  },
+  "deployer": "0x9E5BAbb7d519e86f269E0159Bc178E8d199300E7",
+  "demoAnchorTx": "0x51ce86d252d6ebe8ff74605813ee8bcd417269351c028c4714fbdf8155ba3405"
+}

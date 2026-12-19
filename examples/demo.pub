@@ -1,0 +1,6 @@
+{
+  "format": "pennyvitre-key/1",
+  "algorithm": "SLH-DSA-SHAKE-128s",
+  "public_key": "32bb33da5fbb5e14b4e5030480d19e69da2623b83d77e3e299c89f29edafee59",
+  "note": "public demo key"
+}
